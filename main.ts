@@ -1,7 +1,7 @@
 import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
 
 const entry: string =
-  "Four days in the box. The dog has eaten a sock, a crayon, and half a birthday candle. The dog will not eat me.";
+  "The box still calls me HOT & READY. We don't talk about Friday.";
 
 // Gate: UTF-8 text of 1 to 140 characters, not only white space.
 if (entry.length < 1 || entry.length > 140 || entry.trim().length === 0) {

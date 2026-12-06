@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/u-adzinsyariif-last-slice-one-line-12be72c5/alveyan89/last-slice-one-line/rank.svg)](https://make.fun/bounty/u-adzinsyariif-last-slice-one-line-12be72c5/leaderboard)
 [![reward](https://make.fun/badge/u-adzinsyariif-last-slice-one-line-12be72c5/alveyan89/last-slice-one-line/reward.svg)](https://make.fun/bounty/u-adzinsyariif-last-slice-one-line-12be72c5)
 
-> Four days in the box. The dog has eaten a sock, a crayon, and half a birthday candle. The dog will not eat me.
+> The box still calls me HOT & READY. We don't talk about Friday.
 
 ## Run
 
